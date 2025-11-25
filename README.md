@@ -13,7 +13,7 @@ A modern, real-time stock market dashboard built with React.js featuring grid ma
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: Reactjs, Vite
+- **Frontend**: React 18, Vite
 - **Charts**: Recharts
 - **Styling**: CSS3 with modern design
 - **Build Tool**: Vite
